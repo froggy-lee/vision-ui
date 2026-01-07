@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Sử dụng font-sans đã định nghĩa trong config */
+    @apply font-sans text-base antialiased text-gray-900;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    /* Sử dụng font-heading cho các tiêu đề */
+    @apply font-heading font-bold;
+  }
+}
