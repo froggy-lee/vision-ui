@@ -47,31 +47,35 @@ function SalesByCountry() {
   const [data, setData] = useState(defaultData);
   return (
     <>
-      <div className="overflow-x-auto my-4 p-5 bg-[#121445] rounded-2xl">
+      <div className="overflow-x-auto my-8 p-5 bg-[rgb(18,20,69,0.5)] rounded-2xl">
         <table className="min-w-full">
+          <h1 className="text-xl">Sale by Country</h1>
           <tbody>
             {data.map((item) => {
               return (
-                <tr key={item.id}>
-                  <td>
-                    <span>Country:</span>
+                <tr
+                  key={item.id}
+                  className="border-b-2 border-gray-500 my-3 font-bold"
+                >
+                  <td className="p-3">
+                    <span className="text-xs text-gray-400">Country:</span>
                     <br />
-                    <span>{item.name} </span>
+                    <span className="font-bold">{item.name} </span>
                   </td>
-                  <td className="text-center">
-                    <span>Sales:</span>
+                  <td className="text-center p-3">
+                    <span className="text-xs text-gray-400">Sales:</span>
                     <br />
-                    <span>{item.sales}</span>
+                    <span className="font-bold">{item.sales}</span>
                   </td>
-                  <td className="text-center">
-                    <span>Value:</span>
+                  <td className="text-center p-3">
+                    <span className="text-xs text-gray-400">Value:</span>
                     <br />
-                    <span>{item.value}</span>
+                    <span className="font-bold">{item.value}</span>
                   </td>
-                  <td className="text-center">
-                    <span>Bounce:</span>
+                  <td className="text-center p-3">
+                    <span className="text-xs text-gray-400">Bounce:</span>
                     <br />
-                    <span>{item.bounce}</span>
+                    <span className="font-bold">{item.bounce}</span>
                   </td>
                 </tr>
               );
